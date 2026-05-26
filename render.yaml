@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: nu-trade-search-api
+    runtime: python
+    plan: free
+    rootDir: apps/api
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_NAME
+        value: NU Trade Search
+      - key: CORS_ORIGINS
+        value: https://web-kohl-sigma-94.vercel.app,https://web-83fhdv0wa-nazovuks-projects.vercel.app,http://localhost:3000
+      - key: MIN_PRICE
+        value: "5"
+      - key: MIN_AVG_VOLUME
+        value: "750000"
+      - key: MIN_MARKET_CAP
+        value: "500000000"
+      - key: MIN_TECHNICAL_SCORE
+        value: "8"
+      - key: MIN_OPPORTUNITY_SCORE
+        value: "70"
+      - key: MAX_SCAN_TICKERS
+        value: "60"
+      - key: CACHE_TTL_SECONDS
+        value: "21600"
+      - key: FINNHUB_API_KEY
+        sync: false
+      - key: ALPHA_VANTAGE_API_KEY
+        sync: false
+      - key: SEC_USER_AGENT
+        sync: false

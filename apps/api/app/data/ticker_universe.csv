@@ -1,0 +1,31 @@
+symbol,company_name,exchange,sector
+AAPL,Apple Inc.,NASDAQ,Technology
+MSFT,Microsoft Corporation,NASDAQ,Technology
+NVDA,NVIDIA Corporation,NASDAQ,Technology
+AMD,Advanced Micro Devices Inc.,NASDAQ,Technology
+AMZN,Amazon.com Inc.,NASDAQ,Consumer Cyclical
+META,Meta Platforms Inc.,NASDAQ,Communication Services
+GOOGL,Alphabet Inc.,NASDAQ,Communication Services
+TSLA,Tesla Inc.,NASDAQ,Consumer Cyclical
+AVGO,Broadcom Inc.,NASDAQ,Technology
+JPM,JPMorgan Chase & Co.,NYSE,Financial Services
+BAC,Bank of America Corporation,NYSE,Financial Services
+XOM,Exxon Mobil Corporation,NYSE,Energy
+CVX,Chevron Corporation,NYSE,Energy
+LLY,Eli Lilly and Company,NYSE,Healthcare
+UNH,UnitedHealth Group Incorporated,NYSE,Healthcare
+COST,Costco Wholesale Corporation,NASDAQ,Consumer Defensive
+WMT,Walmart Inc.,NYSE,Consumer Defensive
+HD,The Home Depot Inc.,NYSE,Consumer Cyclical
+NFLX,Netflix Inc.,NASDAQ,Communication Services
+CRM,Salesforce Inc.,NYSE,Technology
+ORCL,Oracle Corporation,NYSE,Technology
+ADBE,Adobe Inc.,NASDAQ,Technology
+NOW,ServiceNow Inc.,NYSE,Technology
+SHOP,Shopify Inc.,NYSE,Technology
+PLTR,Palantir Technologies Inc.,NASDAQ,Technology
+UBER,Uber Technologies Inc.,NYSE,Technology
+PANW,Palo Alto Networks Inc.,NASDAQ,Technology
+CRWD,CrowdStrike Holdings Inc.,NASDAQ,Technology
+SMCI,Super Micro Computer Inc.,NASDAQ,Technology
+MU,Micron Technology Inc.,NASDAQ,Technology

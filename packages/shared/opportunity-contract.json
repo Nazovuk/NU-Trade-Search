@@ -1,0 +1,20 @@
+{
+  "name": "Opportunity",
+  "version": "0.1.0",
+  "displayRules": {
+    "minimumOpportunityScore": 70,
+    "minimumTechnicalScore": 8,
+    "liquidityRequired": true,
+    "riskRewardRequired": true
+  },
+  "scoreWeights": {
+    "technicalSetup": 0.3,
+    "volumeMomentum": 0.15,
+    "optionsQuality": 0.15,
+    "newsSentiment": 0.1,
+    "insiderFilings": 0.1,
+    "earningsGuidanceRisk": 0.1,
+    "sectorMarketContext": 0.05,
+    "riskManagementQuality": 0.05
+  }
+}
