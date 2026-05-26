@@ -2,6 +2,7 @@ import { Activity, AlertCircle, BarChart3, Clock, Database, ShieldCheck } from "
 import type { ReactNode } from "react";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { ReportPanel } from "@/components/ReportPanel";
+import { ScanControls } from "@/components/ScanControls";
 import { ScoreChart } from "@/components/ScoreChart";
 import { getDashboard, getReport } from "@/lib/api";
 
@@ -78,6 +79,7 @@ export default async function Home() {
               </div>
               <ScoreChart opportunities={top} />
             </section>
+            <ScanControls />
           </section>
 
           <section id="today's-best-opportunities" className="space-y-4">
