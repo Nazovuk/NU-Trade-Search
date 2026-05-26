@@ -12,6 +12,8 @@ services:
         value: production
       - key: APP_NAME
         value: NU Trade Search
+      - key: PYTHON_VERSION
+        value: "3.11.9"
       - key: CORS_ORIGINS
         value: https://web-kohl-sigma-94.vercel.app,https://web-83fhdv0wa-nazovuks-projects.vercel.app,http://localhost:3000
       - key: MIN_PRICE
