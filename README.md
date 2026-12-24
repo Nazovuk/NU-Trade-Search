@@ -1,16 +1,42 @@
 # NU Trade Search
 
-Multi-service trading opportunity scanner with a Python API backend and Next.js web interface (`by BizneScope / Nazov Ventures`).
+**Multi-service trading opportunity scanner and protected dashboard**
 
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Build: Passing](https://img.shields.io/badge/Build-Passing-brightgreen.svg)
+Separates a scheduled Python scanning API (`apps/api`) from a Next.js web interface (`apps/web`) over a shared opportunity contract JSON schema.
 
-## Overview
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Build](https://img.shields.io/badge/build-passing-brightgreen.svg)
 
-- Separates scheduled market scanning logic (`apps/api`, Python) from the protected web interface (`apps/web`, Next.js).
-- Uses a shared opportunity schema (`packages/shared/opportunity-contract.json`) between backend and frontend.
-- Protects the web interface with HTTP Basic Auth and isolates configuration through environment variables.
+## Features
 
-## Architecture
+- **Scheduled Market Scanner** - Python service (`apps/api`) handling automated opportunity discovery
+- **Shared Contract** - Unified JSON schema (`packages/shared/opportunity-contract.json`) across backend and UI
+- **Protected Web Interface** - Next.js dashboard (`apps/web`) secured behind HTTP Basic Auth
+- **Deployment Ready** - Includes `render.yaml` and `apps/web/vercel.json` configuration templates
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Web Frontend | Next.js, TypeScript, Tailwind CSS |
+| Scanner API | Python (`apps/api`) |
+| Schema Contract | JSON (`packages/shared`) |
+| Deployment | Render & Vercel |
+
+## Project Structure
+
+```text
+NU-Trade-Search/
+├── apps/
+│   ├── api/        # Python scanning API
+│   └── web/        # Next.js protected web dashboard
+├── packages/
+│   └── shared/     # Shared opportunity contract JSON
+├── database/       # Database schema files
+├── docs/           # Documentation
+├── scripts/        # Helper scripts
+└── render.yaml     # Render deployment blueprint
+```
 
 ```mermaid
 flowchart LR
@@ -23,8 +49,10 @@ flowchart LR
 
 ```bash
 cp .env.example .env
-# Web UI
 cd apps/web && npm install && npm run build
-# API syntax check
-python3 -m compileall apps/api/app
+cd ../.. && python3 -m compileall apps/api/app
 ```
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
