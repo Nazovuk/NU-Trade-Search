@@ -7,6 +7,10 @@ Separates a scheduled Python scanning API (`apps/api`) from a Next.js web interf
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Build](https://img.shields.io/badge/build-passing-brightgreen.svg)
 
+## Preview
+
+![NU Trade Search preview](./docs/screenshots/preview.png)
+
 ## Features
 
 - **Scheduled Market Scanner** - Python service (`apps/api`) handling automated opportunity discovery
